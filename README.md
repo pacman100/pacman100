@@ -25,7 +25,7 @@ I'm Sourab Mangrulkar; an Applied Scientist and Machine Learning Engineer from I
 - 🔭 I’m currently working as an Applied Scientist III at [Eternal](https://www.eternal.com/).
 - 🌱 Exploring Natural Language Processing, Computer Vision and Distributed Training at Scale. Always up for meaningful collaboration.
 - 😄 Pronouns: He/His/Him.
-- ⚡ Painting 🎨, sketching ✍️ and poetry 📝 are my favourite hobbies. Recently, I've started reading up on stocks and economic markets.
+- ⚡ Painting 🎨, sketching ✍️ and poetry 📝 are my favourite hobbies.
 - 📫 How to reach me: &nbsp; [![Linkedin Badge](https://img.shields.io/badge/-smangrul-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/sourab-m/)
 
 ---
